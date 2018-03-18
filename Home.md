@@ -1,6 +1,6 @@
 ESP8266 Relay-Manager
 
-Controlling an relay via web based EPS8266, as an example a powerstrip.
+Controlling a relay via web based EPS8266, as an example a powerstrip.
 
 Features:
 * web based configuration of 1, 4 or 8 Relais
@@ -12,7 +12,7 @@ Features:
 * Alexa Support (coming soon)
 * Google Assistand support - maybe
 
-_currently just an Arduino binary is available for download. After clean up and inline documentation the source code will be provided here_
+_currently just an Arduino binary is available for download. After clean up and inline documentation the source code will be provided here, too_
 
   
 
