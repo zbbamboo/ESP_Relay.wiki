@@ -9,6 +9,8 @@ Features:
 * API (HTTP GET-Parameter) for Smarthome integration
 * Web uploader for customized Websites
 * OTA updater via Web
+*
+* still in progress:
 * Alexa Support (coming soon)
 * Google Assistand support - maybe
 
