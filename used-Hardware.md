@@ -1,10 +1,10 @@
 ### Costs (round about):
-* ESP8266 ~4€
-* Kuman Relay Shield 8ports ~10€
-* PCF8574 ~7€
-* power cable ~5€
-* sockets 8*2€ ~16€
-* shelfs 2*2€ ~4€
+* ESP8266 2* 4€ = ~8€
+* Kuman Relay Shield 8ports 2* 10€ = ~20€
+* PCF8574 2* 7€ = ~ 14€
+* power cable 2* 5€ = ~10€
+* sockets 8* 2€ = ~16€
+* shelfs 2* 2€ = ~4€
 
 
 
