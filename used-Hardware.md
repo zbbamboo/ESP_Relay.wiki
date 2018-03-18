@@ -3,7 +3,7 @@
 * Kuman Relay Shield 8ports ~10€
 * PCF8574 ~7€
 * power cable ~5€
-* sockets 8*2€ ~8€
+* sockets 8*2€ ~16€
 * shelfs 2*2€ ~4€
 
 
