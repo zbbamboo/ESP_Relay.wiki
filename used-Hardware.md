@@ -1,0 +1,1 @@
+[Kuman Relay Shield Module](https://www.amazon.de/gp/product/B014L10Q52/ref=oh_aui_detailpage_o05_s00?ie=UTF8&psc=1) 8 Kanäle Relais Modul Brett 5V für Arduino UNO 2560 1280 PIC DSP AVR ARM STM32 Raspberry Pi DSP K30
